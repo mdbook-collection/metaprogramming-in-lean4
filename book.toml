@@ -1,0 +1,8 @@
+[book]
+title = "Metaprogramming in Lean 4"
+authors = ["Arthur Paulino", "Damiano Testa", "Edward Ayers", "Evgenia Karunus", "Henrik Böving", "Jannis Limperg", "Siddhartha Gadgil", "Siddharth Bhat"]
+language = "en"
+src = "src"
+
+[build]
+create-missing = false
